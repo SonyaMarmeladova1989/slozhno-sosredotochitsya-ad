@@ -1,0 +1,12 @@
+:root.theme-dark {
+  --bg-color: #000028;
+  --bg-image: url("../images/cover-image-dark.png");
+  --accent-color: #ff0070;
+  --title-color: #ff0070;
+  --text-color: #f1b2e9;
+  --text-color-secondary: #f1b2e9;
+  --button-color: #ff0070;
+  --button-hover-border: rgba(255, 0, 112, 0.4);
+  --decor-color: #ff0070;
+  --rec-display: block;
+}
