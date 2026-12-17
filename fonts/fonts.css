@@ -1,15 +1,29 @@
 @font-face {
+<<<<<<< HEAD
   font-family: "IBM Plex Mono";
   src: url("./IBMPlexMono-Regular.woff") format("woff");
   font-weight: 400;
   font-style: normal;
+=======
+  font-family: 'IBM Plex mono';
+  src: url(./IBMPlexMono-Regular.woff) format('woff');
+  font-weight: normal;
+>>>>>>> 0d17725e6a221a2a659fe72060ad19e7fd317102
   font-display: swap;
 }
 
 @font-face {
+<<<<<<< HEAD
   font-family: "IBM Plex Mono";
   src: url("./IBMPlexMono-Bold.woff") format("woff");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
+=======
+  font-family: 'IBM Plex mono';
+  src: url(./IBMPlexMono-Bold.woff) format('woff');
+  font-weight: bold;
+  font-display: swap;
+}
+>>>>>>> 0d17725e6a221a2a659fe72060ad19e7fd317102
